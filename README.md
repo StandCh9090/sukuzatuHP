@@ -2,4 +2,4 @@
 LINEオープンチャット「Scratch雑談・相談広場」のホームページです。
 
 # URL
-https://stand.ndjp.net/sukuzatu/
+https://cf410638.cloudfree.jp/sukuzatu
